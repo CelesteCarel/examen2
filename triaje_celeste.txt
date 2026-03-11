@@ -1,0 +1,6 @@
+FICHA DE TRIAJE
+Paciente: celeste
+Edad: 20
+Sintoma: gripita
+Prioridad: MEDIA
+Fecha: 2026-03-10 18:00:12.703563
